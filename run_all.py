@@ -184,7 +184,7 @@ def main(argv=None) -> int:
     if not chosen:
         chosen = sorted(results, key=lambda r: -r.counts()["ABSENT"])[:3]
     sub = viz.submission_composite(chosen, cfg.submission_width,
-                                   f"CAD vs Real Part Presence Verification – {cfg.author}")
+                                   f"CAD vs Real Part Presence Verification – {cfg.author} ({cfg.author_email})")
     imwrite(a.out / "SUBMISSION_SCREENSHOT.png", sub)
     # Final images for the README (docs/images is tracked by git; outputs/ is not).
     if not publish:

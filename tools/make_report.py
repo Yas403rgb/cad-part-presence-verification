@@ -82,10 +82,10 @@ def _f(x):
 def build():
     doc = SimpleDocTemplate(str(ROOT / "report" / "VizExperts_Assignment_Report.pdf"), pagesize=A4,
                             leftMargin=1.6 * cm, rightMargin=1.6 * cm, topMargin=1.4 * cm, bottomMargin=1.4 * cm,
-                            title="CAD vs Real Part Presence Verification", author="Yaswanth Bandaru")
+                            title="CAD vs Real Part Presence Verification", author="Yaswanth Bandaru (yaswanthbandaru04@gmail.com)")
     S = []
     S += [Paragraph("CAD vs Real Part Presence Verification", TITLE),
-          Paragraph("VizExperts AI Developer Intern assignment &middot; Yaswanth Bandaru &middot; 9 Dec 2026", SUB),
+          Paragraph("VizExperts AI Developer Intern assignment &middot; Yaswanth Bandaru &middot; yaswanthbandaru04@gmail.com &middot; 9 Dec 2026", SUB),
           Spacer(1, 8)]
     S += [Paragraph("1. Problem", H2), Paragraph(
         "Each test case provides a real photo of a physical assembly, a CAD render of the same assembly, a stencil "
@@ -184,7 +184,7 @@ def build():
         "render/photo gap. Next steps: synthetic-trained matching or render-and-compare.",
         "Edge-on slivers (part 27) cannot be judged from one view, and tampered-but-present parts end up UNCERTAIN.",
         "Next: CAD-synthetic training data, 6-DoF pose, a learned segmenter for true dimensions, and multi-view fusion."])
-    S += [Spacer(1, 4), Paragraph("Code, outputs and decisions log: repository <i>cad-part-presence-verification</i> "
+    S += [Spacer(1, 4), Paragraph("Code, outputs and decisions log: https://github.com/Yas403rgb/cad-part-presence-verification "
                                   "(README.md, DECISIONS.md, docs/ARCHITECTURE.md).", SM)]
     (ROOT / "report").mkdir(exist_ok=True)
     doc.build(S)

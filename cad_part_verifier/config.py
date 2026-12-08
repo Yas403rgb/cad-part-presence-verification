@@ -72,6 +72,7 @@ class Config:
     # ---------------- drawing ----------------
     submission_width: int = 1920
     author: str = "Yaswanth Bandaru"
+    author_email: str = "yaswanthbandaru04@gmail.com"
 
     @classmethod
     def load(cls, path: str | Path | None = None) -> "Config":

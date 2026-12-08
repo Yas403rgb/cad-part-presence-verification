@@ -1,6 +1,8 @@
 # CAD vs Real: Part Presence Verification
 
-VizExperts AI Developer Intern assignment, by **Yaswanth Bandaru**.
+VizExperts AI Developer Intern assignment, by **Yaswanth Bandaru** (yaswanthbandaru04@gmail.com).
+
+Repository: https://github.com/Yas403rgb/cad-part-presence-verification
 
 Given a **real photo** of an assembly, a **CAD render** of it, a per-part **stencil mask** of the render and a
 **JSON** part map, decide for every part whether it is **PRESENT** or **ABSENT** in the real photo (Problem 1), and
@@ -134,16 +136,10 @@ report/              VizExperts_Assignment_Report.pdf
 tests/               pytest
 ```
 
-## Publishing to GitHub
-
-The repo is initialised and committed locally. To publish it (with the GitHub CLI):
+## Clone
 
 ```powershell
-gh repo create cad-part-presence-verification --public --source . --push
+git clone https://github.com/Yas403rgb/cad-part-presence-verification.git
 ```
 
-or create an empty public repo `cad-part-presence-verification` on github.com and run:
-
-```powershell
-git remote add origin https://github.com/<your-user>/cad-part-presence-verification.git; git push -u origin main
-```
+Author: Yaswanth Bandaru (yaswanthbandaru04@gmail.com)
