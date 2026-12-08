@@ -67,6 +67,8 @@ Ground truth: `data/ground_truth.json` (5 photos, 60 scored parts, 5 ABSENT). Ev
 **All cases:** accuracy 0.983 (UNCERTAIN counted as wrong), ABSENT precision 1.00, ABSENT recall 1.00,
 **0 false alarms**, 1 uncertain. Full table, confusion matrix and ablation: `outputs/metrics.md`.
 
+Fallback check: in a fresh environment where `transformers` failed to install, the pipeline fell back to HOG features automatically. It still found all 5 ABSENT parts with 0 false alarms, but flagged 4 more parts UNCERTAIN (accuracy 0.917).
+
 | TestImage (painted out) | TestCase2 (missing bolts) |
 |---|---|
 | ![](docs/images/BG_00_TestImage__absent_parts.jpg) | ![](docs/images/TestCase2_BG_00__absent_parts.jpg) |
