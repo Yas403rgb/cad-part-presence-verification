@@ -1,0 +1,469 @@
+{
+  "_doc": "Build data/ground_truth.json and evidence crops.\n\nThe pixel diff against the golden photo BG_00.png is used ONLY here, to find where the edited test\nimages were changed. The verdict for each changed region was then decided by looking at the crops\n(saved to data/gt_evidence/). The detector itself never sees BG_00 as a reference.\n\nLabels: PRESENT, ABSENT, AMBIGUOUS (cannot be judged from the photo; excluded from metrics).",
+  "cases": {
+    "BG_00": {
+      "dataset": "AI_sample_CAD",
+      "real": "BG_00.png",
+      "diff_regions_fullres": [],
+      "parts": {
+        "2": {
+          "name": "box",
+          "display_name": "Box",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "6": {
+          "name": "large_washer_5",
+          "display_name": "Large washer 5",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "7": {
+          "name": "large_washer_4",
+          "display_name": "Large washer 4",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "8": {
+          "name": "large_washer_3",
+          "display_name": "Large washer 3",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "9": {
+          "name": "large_washer_2",
+          "display_name": "Large washer 2",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "10": {
+          "name": "large_washer_1",
+          "display_name": "Large washer 1",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "16": {
+          "name": "M8_nuts_3",
+          "display_name": "M8 Nut 3",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "22": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+          "display_name": "Hex nut .019",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "23": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+          "display_name": "Hex nut .020",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "24": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+          "display_name": "Hex nut .021",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "25": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+          "display_name": "Hex nut .017",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "26": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+          "display_name": "Hex nut .018",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "27": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+          "display_name": "Hex nut .003",
+          "status": "AMBIGUOUS",
+          "evidence": "Exterior nut on the left wall is a 35-px grazing sliver in the CAD view; the photo's viewpoint does not show the box's left exterior, so presence cannot be judged"
+        },
+        "32": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+          "display_name": "Hex nut .028",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        }
+      }
+    },
+    "BG_00_TestImage": {
+      "dataset": "AI_sample_CAD",
+      "real": "BG_00_TestImage.png",
+      "diff_regions_fullres": [
+        [
+          2696,
+          875,
+          2952,
+          1137,
+          37014
+        ],
+        [
+          2608,
+          888,
+          2752,
+          1144,
+          10738
+        ]
+      ],
+      "parts": {
+        "2": {
+          "name": "box",
+          "display_name": "Box",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "6": {
+          "name": "large_washer_5",
+          "display_name": "Large washer 5",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "7": {
+          "name": "large_washer_4",
+          "display_name": "Large washer 4",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "8": {
+          "name": "large_washer_3",
+          "display_name": "Large washer 3",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "9": {
+          "name": "large_washer_2",
+          "display_name": "Large washer 2",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "10": {
+          "name": "large_washer_1",
+          "display_name": "Large washer 1",
+          "status": "ABSENT",
+          "evidence": "Top-right large washer painted out together with the head"
+        },
+        "16": {
+          "name": "M8_nuts_3",
+          "display_name": "M8 Nut 3",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "22": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+          "display_name": "Hex nut .019",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "23": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+          "display_name": "Hex nut .020",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "24": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+          "display_name": "Hex nut .021",
+          "status": "ABSENT",
+          "evidence": "Top-right hex head painted out with panel colour (diff region 2608-2952 x 874-1144)"
+        },
+        "25": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+          "display_name": "Hex nut .017",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "26": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+          "display_name": "Hex nut .018",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "27": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+          "display_name": "Hex nut .003",
+          "status": "AMBIGUOUS",
+          "evidence": "Exterior nut on the left wall is a 35-px grazing sliver in the CAD view; the photo's viewpoint does not show the box's left exterior, so presence cannot be judged"
+        },
+        "32": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+          "display_name": "Hex nut .028",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        }
+      }
+    },
+    "BG_00_TestImage2": {
+      "dataset": "AI_sample_CAD",
+      "real": "BG_00_TestImage2.png",
+      "diff_regions_fullres": [
+        [
+          2636,
+          852,
+          2952,
+          1025,
+          20201
+        ],
+        [
+          2664,
+          963,
+          2833,
+          1120,
+          11412
+        ],
+        [
+          2608,
+          984,
+          2950,
+          1153,
+          14436
+        ]
+      ],
+      "parts": {
+        "2": {
+          "name": "box",
+          "display_name": "Box",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "6": {
+          "name": "large_washer_5",
+          "display_name": "Large washer 5",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "7": {
+          "name": "large_washer_4",
+          "display_name": "Large washer 4",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "8": {
+          "name": "large_washer_3",
+          "display_name": "Large washer 3",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "9": {
+          "name": "large_washer_2",
+          "display_name": "Large washer 2",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "10": {
+          "name": "large_washer_1",
+          "display_name": "Large washer 1",
+          "status": "PRESENT",
+          "evidence": "Washer ring still visible around the re-pasted head (tampered appearance)"
+        },
+        "16": {
+          "name": "M8_nuts_3",
+          "display_name": "M8 Nut 3",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "22": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+          "display_name": "Hex nut .019",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "23": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+          "display_name": "Hex nut .020",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "24": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+          "display_name": "Hex nut .021",
+          "status": "PRESENT",
+          "evidence": "Region edited: head+washer re-pasted rotated ~180 deg, upscaled/pixelated, same centre and size. A hex head is still physically there -> PRESENT (tampered appearance)"
+        },
+        "25": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+          "display_name": "Hex nut .017",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "26": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+          "display_name": "Hex nut .018",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "27": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+          "display_name": "Hex nut .003",
+          "status": "AMBIGUOUS",
+          "evidence": "Exterior nut on the left wall is a 35-px grazing sliver in the CAD view; the photo's viewpoint does not show the box's left exterior, so presence cannot be judged"
+        },
+        "32": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+          "display_name": "Hex nut .028",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        }
+      }
+    },
+    "BG_00_TestImage3": {
+      "dataset": "AI_sample_CAD",
+      "real": "BG_00_TestImage3.png",
+      "diff_regions_fullres": [
+        [
+          1456,
+          984,
+          1636,
+          1149,
+          12207
+        ]
+      ],
+      "parts": {
+        "2": {
+          "name": "box",
+          "display_name": "Box",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "6": {
+          "name": "large_washer_5",
+          "display_name": "Large washer 5",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "7": {
+          "name": "large_washer_4",
+          "display_name": "Large washer 4",
+          "status": "PRESENT",
+          "evidence": "Washer ring around the scribble is untouched"
+        },
+        "8": {
+          "name": "large_washer_3",
+          "display_name": "Large washer 3",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "9": {
+          "name": "large_washer_2",
+          "display_name": "Large washer 2",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "10": {
+          "name": "large_washer_1",
+          "display_name": "Large washer 1",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "16": {
+          "name": "M8_nuts_3",
+          "display_name": "M8 Nut 3",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "22": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+          "display_name": "Hex nut .019",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "23": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+          "display_name": "Hex nut .020",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "24": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+          "display_name": "Hex nut .021",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "25": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+          "display_name": "Hex nut .017",
+          "status": "ABSENT",
+          "evidence": "Top-left hex head replaced by a brown scribble pattern (diff region 1456-1636 x 984-1150); foreign object -> original part ABSENT"
+        },
+        "26": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+          "display_name": "Hex nut .018",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "27": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+          "display_name": "Hex nut .003",
+          "status": "AMBIGUOUS",
+          "evidence": "Exterior nut on the left wall is a 35-px grazing sliver in the CAD view; the photo's viewpoint does not show the box's left exterior, so presence cannot be judged"
+        },
+        "32": {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+          "display_name": "Hex nut .028",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        }
+      }
+    },
+    "TestCase2_BG_00": {
+      "dataset": "TestCase2",
+      "real": "BG_00.png",
+      "diff_regions_fullres": [],
+      "parts": {
+        "2": {
+          "name": "Side cover-1",
+          "display_name": "Side cover 1",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "15": {
+          "name": "Bolts_M10_5",
+          "display_name": "M10 Bolt 5",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "19": {
+          "name": "Bolts_M10_1",
+          "display_name": "M10 Bolt 1",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "28": {
+          "name": "Bolts_M8_4",
+          "display_name": "M8 Bolt 4",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "29": {
+          "name": "Bolts_M8_3",
+          "display_name": "M8 Bolt 3",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        },
+        "30": {
+          "name": "Bolts_M8_2",
+          "display_name": "M8 Bolt 2",
+          "status": "ABSENT",
+          "evidence": "Top-left plate bolt missing: empty hole visible"
+        },
+        "31": {
+          "name": "Bolts_M8_1",
+          "display_name": "M8 Bolt 1",
+          "status": "ABSENT",
+          "evidence": "Top-right plate bolt missing: empty hole visible"
+        },
+        "32": {
+          "name": "Box",
+          "display_name": "Box",
+          "status": "PRESENT",
+          "evidence": "Visually present in the photo"
+        }
+      }
+    }
+  }
+}
