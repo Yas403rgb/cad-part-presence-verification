@@ -92,17 +92,17 @@ if spec is not None and st.sidebar.button("Run", type="primary"):
     st.caption(f"Registration: {res.reg.method} (chamfer {res.reg.chamfer:.2f} px) · features: {emb.kind} · "
                f"fusion: {model.source}")
     sbs = viz.side_by_side(res)
-    st.image(cv2.cvtColor(sbs, cv2.COLOR_BGR2RGB), use_container_width=True)
+    st.image(cv2.cvtColor(sbs, cv2.COLOR_BGR2RGB), width="stretch")
     rows = part_rows(res)
     st.dataframe([{k: r.get(k) for k in ("id", "display_name", "category", "status", "p_present", "reason")}
-                  for r in rows], use_container_width=True, hide_index=True)
+                  for r in rows], width="stretch", hide_index=True)
     tabs = st.tabs(["Absent parts", "Present parts", "Registration overlay"])
     absent = viz.absent_view(res)
     present = viz.present_view(res)
     from cad_part_verifier.registration import overlay_image
     ov = overlay_image(res.case.real, res.case.cad, res.reg.H, res.case.masks, res.refined, res.reg.method)
     for tab, img in zip(tabs, (absent, present, ov)):
-        tab.image(cv2.cvtColor(img, cv2.COLOR_BGR2RGB), use_container_width=True)
+        tab.image(cv2.cvtColor(img, cv2.COLOR_BGR2RGB), width="stretch")
     d1, d2, d3 = st.columns(3)
     d1.download_button("result_side_by_side.png", to_png(sbs), "result_side_by_side.png", "image/png")
     d2.download_button("report.json", json.dumps(rows, indent=2, default=str), "report.json", "application/json")
