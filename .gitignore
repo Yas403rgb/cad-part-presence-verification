@@ -1,0 +1,21 @@
+# environments / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/
+scratch/
+
+# large data: the sample images are not ours to redistribute (and are ~130 MB)
+data/**/*.png
+data/**/*.bmp
+data/**/*.jpg
+data/**/*.jpeg
+data/*.zip
+# ...but keep the small, hand-made artefacts
+!data/gt_evidence/
+!data/gt_evidence/*.png
+
+# generated outputs (final screenshots are copied to docs/images/ by run_all.py)
+outputs/

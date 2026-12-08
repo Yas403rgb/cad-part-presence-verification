@@ -1,0 +1,7 @@
+# Optional overrides of cad_part_verifier/config.py (shared by every image; nothing per-image).
+# Uncomment to change.
+# work_long_side: 1600
+# p_present: 0.6
+# p_absent: 0.4
+# location_tol_mm: 6.0
+# dimension_tol_frac: 0.25
